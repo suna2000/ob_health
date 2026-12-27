@@ -1,0 +1,7 @@
+{
+  "default_branch": "main",
+  "conventional_commits": ["feat", "fix", "docs", "refactor", "test", "chore", "perf", "ci", "build"],
+  "commit_message_format": "{type}: {description}",
+  "shallow_clone_default": true,
+  "shallow_depth": 1
+}

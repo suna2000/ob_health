@@ -1,2 +1,4 @@
 .workbuddy/
 .obsidian-mcp/
+.obsidian/plugins/*/data.json
+.obsidian/workspace.json

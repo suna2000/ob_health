@@ -1,0 +1,9 @@
+{
+  "id": "ob-health-pipeline",
+  "name": "OB Health Pipeline",
+  "version": "1.0.0",
+  "minAppVersion": "1.11.4",
+  "description": "健康知识库一体化流水线：隐私闸门 → MinerU 解析 → Karpathy Wiki 摄入 → Git 同步，内置 4 个 Skill 与模板配置。",
+  "author": "Suna",
+  "isDesktopOnly": true
+}
